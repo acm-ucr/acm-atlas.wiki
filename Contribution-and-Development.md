@@ -3,6 +3,11 @@ Run the following command to obtain a local copy of this repository! This only n
 git clone https://github.com/acm-ucr/acm-dev.git
 ``` 
 
+Run the following to install all dependencies:
+```
+npm install
+```
+
 Check out the [issues](https://github.com/acm-ucr/acm-dev/issues) tab to see current thats that need to be worked on! 
 
 
