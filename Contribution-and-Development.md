@@ -9,6 +9,11 @@ Run the following to install all dependencies:
 npm install
 ```
 
+To run the local server on port 3000, run:
+```
+npm run dev
+```
+
 Check out the [issues](https://github.com/acm-ucr/acm-dev/issues) tab to see current thats that need to be worked on! 
 
 
