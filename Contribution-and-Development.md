@@ -1,6 +1,7 @@
 Run the following command to obtain a local copy of this repository! This only needs to happen once! 
 ```
 git clone https://github.com/acm-ucr/acm-dev.git
+cd acm-dev
 ``` 
 
 Run the following to install all dependencies:
