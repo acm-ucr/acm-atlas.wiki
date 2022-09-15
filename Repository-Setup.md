@@ -1,5 +1,5 @@
 `dev` branch represents a developer's environment where we can test out new features, changes without affecting 
-the version that the general public will be using. 
+the version that the general public will be using. This branch is hosted at `acm-dev.cs.ucr.edu`. This is an internal site only, please do not share this link. This site is for development purposes only. If you must share a link, please use the production link below.
 
 `main` branch represents the version that the public will have access to! Changes to this branch must be checked to
-ensure no errors, hence the `dev` branch. Both of these branches are controlled by scripts on UCR servers that allow us to not have to worry about the deployment process as UCR servers will handle the compiling and building of the project.
+ensure no errors, hence the `dev` branch. Both of these branches are controlled by scripts on UCR servers that allow us to not have to worry about the deployment process as UCR servers will handle the compiling and building of the project. This branch is hosted at `acm.cs.ucr.edu` and is a production site. This is the site that all end users will be seeing. As developers, it is our goal to ensure that this website is never down and always working.
